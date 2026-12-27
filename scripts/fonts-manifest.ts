@@ -41,7 +41,7 @@ const BUILTIN_FAMILIES = [
 type Overrides = {
   notes?: Record<string, string>
   families?: Record<string, string>
-  /** Per-file weight override for fonts whose OS/2 usWeightClass lies ("Helvetica Light" → 300). */
+  /** Per-file weight override for fonts whose OS/2 usWeightClass lies ("Gontserrat Thin" → 100). */
   weights?: Record<string, number>
 }
 

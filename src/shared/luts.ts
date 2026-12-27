@@ -3,8 +3,8 @@ import { BUNDLED_LUTS } from './luts.generated'
 /**
  * LUTs (color grades) that come with Luca: .cube files in resources/luts/, served to previews at
  * /luts/ and copied into a project as `luts/<file>` when applied — so a graded project exports
- * without needing the app's copy. To add one, drop its .cube in resources/luts/, give it a note in
- * resources/luts/luts.json and run `npm run luts`.
+ * without needing the app's copy. To add one, write its recipe in scripts/luts-build.ts, give it a
+ * note in resources/luts/luts.json and run `npm run luts`.
  */
 export { BUNDLED_LUTS }
 

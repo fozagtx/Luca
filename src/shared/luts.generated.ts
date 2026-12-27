@@ -12,7 +12,7 @@ export const BUNDLED_LUTS: {
     file: 'AestheticLut.cube',
     name: 'Aesthetic',
     note: 'Soft warm tones with a gentle fade',
-    size: 16
+    size: 33
   },
   {
     id: 'basic-grade',
@@ -33,13 +33,20 @@ export const BUNDLED_LUTS: {
     file: 'BlueDarkVibes.cube',
     name: 'Blue Dark Vibes',
     note: 'Deep blue shadows, moody and dark',
-    size: 16
+    size: 33
   },
   {
     id: 'blue-hour',
     file: 'BlueHour.cube',
     name: 'Blue Hour',
     note: 'Dusk blues, calm and cinematic',
+    size: 33
+  },
+  {
+    id: 'coastal-morning',
+    file: 'CoastalMorning.cube',
+    name: 'Coastal Morning',
+    note: 'Soft coastal light, airy and bright',
     size: 33
   },
   {
@@ -61,21 +68,21 @@ export const BUNDLED_LUTS: {
     file: 'DarkAesthetic.cube',
     name: 'Dark Aesthetic',
     note: 'Moody dark grade, muted and dramatic',
-    size: 16
+    size: 33
   },
   {
     id: 'dark-aesthetic-v2',
     file: 'DarkAestheticV2.cube',
     name: 'Dark Aesthetic 2',
-    note: 'The same moody dark look, refined',
-    size: 16
+    note: 'The same moody dark look, with more contrast',
+    size: 33
   },
   {
     id: 'dark-aesthetic-filter',
     file: 'DarkAestheticFilter.cube',
     name: 'Dark Aesthetic Filter',
     note: 'Heavy shadows with a film noir lean',
-    size: 16
+    size: 33
   },
   {
     id: 'dark-and-somber',
@@ -92,31 +99,10 @@ export const BUNDLED_LUTS: {
     size: 33
   },
   {
-    id: 'jof2-basic',
-    file: 'Jof2Basic.cube',
-    name: 'JOF Basic',
-    note: 'Neutral creator grade, subtle contrast',
-    size: 33
-  },
-  {
-    id: 'jof2-low-contrast',
-    file: 'Jof2LowContrast.cube',
-    name: 'JOF Low Contrast',
+    id: 'low-contrast',
+    file: 'LowContrast.cube',
+    name: 'Low Contrast',
     note: 'Low-contrast filmic softness',
-    size: 33
-  },
-  {
-    id: 'jof2-subtle-basic',
-    file: 'Jof2SubtleBasic.cube',
-    name: 'JOF Subtle',
-    note: 'Barely-there grade, natural skin',
-    size: 33
-  },
-  {
-    id: 'long-beach-morning',
-    file: 'LongBeachMorning.cube',
-    name: 'Long Beach Morning',
-    note: 'Soft coastal light, airy and bright',
     size: 33
   },
   {
@@ -141,6 +127,13 @@ export const BUNDLED_LUTS: {
     size: 33
   },
   {
+    id: 'neutral-grade',
+    file: 'NeutralGrade.cube',
+    name: 'Neutral',
+    note: 'Neutral grade, subtle contrast',
+    size: 33
+  },
+  {
     id: 'orange-and-blue',
     file: 'OrangeAndBlue.cube',
     name: 'Orange & Blue',
@@ -152,6 +145,13 @@ export const BUNDLED_LUTS: {
     file: 'SoftBlackAndWhite.cube',
     name: 'Soft Black & White',
     note: 'Soft monochrome, gentle greys',
+    size: 33
+  },
+  {
+    id: 'subtle',
+    file: 'Subtle.cube',
+    name: 'Subtle',
+    note: 'Barely-there grade, natural skin',
     size: 33
   },
   {

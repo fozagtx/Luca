@@ -1,3 +1,8 @@
+/*
+ * From shadercn (https://github.com/shadcn-labs/shadercn), MIT License.
+ * Copyright (c) 2026 Shadcn Labs. Full terms: ./LICENSE-shadercn.txt
+ */
+
 import { d } from 'typegpu'
 import type { Effect, Gpu } from 'vgpu'
 import { clock, effect, frameLoop, init, surface, Uniform } from 'vgpu'

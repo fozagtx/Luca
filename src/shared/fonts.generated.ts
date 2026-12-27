@@ -3,11 +3,6 @@ import type { ProjectFontFace } from './types'
 
 export const BUNDLED_FONTS: { family: string; note: string; faces: ProjectFontFace[] }[] = [
   {
-    family: 'Agraham',
-    note: 'Elegant display serif; its numbers are ornaments',
-    faces: [{ file: 'Agraham.otf', weight: 400, italic: false }]
-  },
-  {
     family: 'Archivo',
     note: 'Neutral grotesque for small captions and labels (the Studio look)',
     faces: [
@@ -36,25 +31,12 @@ export const BUNDLED_FONTS: { family: string; note: string; faces: ProjectFontFa
     faces: [{ file: 'BebasNeue-Regular.ttf', weight: 400, italic: false }]
   },
   {
-    family: 'Cralika',
-    note: 'Sharp editorial serif with a fashion edge',
-    faces: [
-      { file: 'Cralika.otf', weight: 400, italic: false },
-      { file: 'Cralika-Italic.otf', weight: 400, italic: true }
-    ]
-  },
-  {
     family: 'DM Mono',
     note: 'Clean monospace for small caps labels, kickers and terminals (the Studio look)',
     faces: [
       { file: 'DMMono-Regular.ttf', weight: 400, italic: false },
       { file: 'DMMono-Medium.ttf', weight: 500, italic: false }
     ]
-  },
-  {
-    family: 'Gellisto',
-    note: 'Friendly rounded script, hand-lettered feel',
-    faces: [{ file: 'Gellisto.ttf', weight: 400, italic: false }]
   },
   {
     family: 'Gontserrat',
@@ -81,51 +63,12 @@ export const BUNDLED_FONTS: { family: string; note: string; faces: ProjectFontFa
     ]
   },
   {
-    family: 'Helvetica',
-    note: 'The Swiss classic, clean and neutral',
-    faces: [
-      { file: 'Helvetica-Light.ttf', weight: 300, italic: false },
-      { file: 'Helvetica-Regular.ttf', weight: 400, italic: false },
-      { file: 'Helvetica-Oblique.ttf', weight: 400, italic: true },
-      { file: 'Helvetica-Bold.ttf', weight: 700, italic: false },
-      { file: 'Helvetica-BoldOblique.ttf', weight: 700, italic: true }
-    ]
-  },
-  {
-    family: 'Helvetica Compressed',
-    note: 'Ultra-condensed poster caps',
-    faces: [{ file: 'Helvetica-Compressed.otf', weight: 400, italic: false }]
-  },
-  {
-    family: 'Helvetica Rounded',
-    note: "Helvetica's bold cut with softened corners",
-    faces: [{ file: 'HelveticaRounded-Bold.otf', weight: 700, italic: false }]
-  },
-  {
     family: 'Instrument Serif',
     note: 'Condensed editorial serif; its italic marks the words that matter',
     faces: [
       { file: 'InstrumentSerif-Regular.ttf', weight: 400, italic: false },
       { file: 'InstrumentSerif-Italic.ttf', weight: 400, italic: true }
     ]
-  },
-  {
-    family: 'Loki Cola',
-    note: 'Spencerian soda-script classic',
-    faces: [{ file: 'LokiCola.ttf', weight: 400, italic: false }]
-  },
-  {
-    family: 'Mermaid',
-    note: 'Bold storybook serif',
-    faces: [
-      { file: 'Mermaid-Regular.ttf', weight: 400, italic: false },
-      { file: 'Mermaid-Bold.ttf', weight: 700, italic: false }
-    ]
-  },
-  {
-    family: 'Mermaid Swash Caps',
-    note: 'Mermaid with flourished capitals, for titles',
-    faces: [{ file: 'MermaidSwashCaps-Bold.ttf', weight: 700, italic: false }]
   },
   {
     family: 'Min Sans',

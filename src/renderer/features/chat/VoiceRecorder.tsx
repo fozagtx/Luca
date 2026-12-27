@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
 import { Check, LoaderCircle, Square, VolumeX, X } from 'lucide-react'
 import { useEffect, useLayoutEffect, useRef, useState, type ReactElement } from 'react'
-import { orb25Orb } from '../../components/orbs/orb-25/meta'
 import { createOrbRenderer, type OrbDrive, type OrbState } from '../../components/orbs/renderer'
+import { voiceOrb } from '../../components/orbs/voice-orb/meta'
 import { Tip } from '../../components/ui/tooltip'
 import { cn } from '../../lib/cn'
 import { clock } from '../../lib/timecode'
@@ -286,7 +286,7 @@ function orbState(phase: VoicePhase): OrbState {
 }
 
 /**
- * Luca's voice orb (shadercn ORB-25). The frame loop reads the phase and the microphone level
+ * Luca's voice orb. The frame loop reads the phase and the microphone level
  * straight from the voice store, so it follows the conversation without re-rendering React.
  * `onError` fires when WebGPU can't start, so the level meter can stand in.
  */
@@ -310,7 +310,7 @@ function VoiceOrb({
     const heard = { input: 0 }
     const renderer = createOrbRenderer({
       canvas,
-      variant: orb25Orb,
+      variant: voiceOrb,
       drive: () => {
         const voice = useVoice.getState()
         drive.state = orbState(voice.phase)

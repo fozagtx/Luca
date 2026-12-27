@@ -119,7 +119,7 @@ export const CAPTION_STYLES: CaptionStyle[] = [
     layout: 'scatter',
     hero: {
       scale: 4.6,
-      font: 'Cralika',
+      font: 'Instrument Serif',
       weight: 400,
       uppercase: true,
       color: '#D4141C',
