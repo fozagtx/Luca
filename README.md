@@ -153,4 +153,6 @@ The app itself never names the tools below; they are here for people building Lu
 
 ## License
 
-MIT © fozagtx. HyperFrames, Remotion and remocn are subject to their own licenses, and so are the fonts in `resources/fonts/`.
+[MIT](LICENSE.md) © fozagtx. HyperFrames, Remotion and remocn are subject to their own licenses, and so are the fonts in `resources/fonts/`.
+
+**Exception:** the voice orb shaders in `src/renderer/components/orbs/orb-07/gpu.ts` and `src/renderer/components/orbs/orb-25/gpu.ts` are by [XorDev](https://x.com/XorDev) and are not covered by the MIT license: non-commercial use only, with attribution to XorDev.
