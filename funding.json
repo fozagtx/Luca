@@ -1,0 +1,62 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Ibrahim Pima (fozagtx)",
+    "email": "ibrahimpima76@gmail.com",
+    "description": "Solo developer and maintainer of Luca, an open-source AI video editor for macOS.",
+    "webpageUrl": {
+      "url": "https://github.com/fozagtx",
+      "wellKnown": "https://github.com/fozagtx/Luca/blob/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "luca",
+      "name": "Luca",
+      "description": "Luca is a free, MIT-licensed macOS desktop app (Apple silicon, macOS 13+) that makes explainer, launch, tutorial and talking-head videos. You describe the video, or drop a voiceover, footage or screenshots, pick Motion, Classic or Studio, and Luca plans and builds the edit. You then keep changing it by talking to it. It runs on the user's own Claude subscription through Claude Code, can use OpenAI-compatible model endpoints, uses AssemblyAI for word-level transcription and captions, and Pexels for B-roll. Projects are plain folders on disk, every change is saved as a restorable version, and on-device models handle speaker cut-out.",
+      "webpageUrl": {
+        "url": "https://fozagtx.github.io/Luca/",
+        "wellKnown": "https://fozagtx.github.io/Luca/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/fozagtx/Luca",
+        "wellKnown": "https://github.com/fozagtx/Luca/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": [
+        "video-editing",
+        "ai",
+        "macos",
+        "electron",
+        "desktop-app",
+        "captions",
+        "developer-tools"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-wire",
+        "type": "bank",
+        "address": "",
+        "description": "USD bank wire transfer. Account details provided privately upon grant approval (contact ibrahimpima76@gmail.com)."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "luca-development",
+        "status": "active",
+        "name": "Luca development and maintenance",
+        "description": "Supports continued development of Luca: Apple code signing and notarization for macOS builds, security hardening, testing, documentation, and roadmap features including cloud rendering, collaboration, and mobile apps.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank-wire"]
+      }
+    ]
+  }
+}
